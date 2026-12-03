@@ -7,7 +7,7 @@
   <title>井字小宇宙 — 井字遊戲</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap');
-    :root{color-scheme:light;--ink:#20211f;--muted:#85867f;--paper:#f5f4f0;--white:#fffefa;--line:#e7e5de;--lime:#d7f36a;--coral:#fc806b;--blue:#6879ed;--shadow:0 22px 70px #26281d12}
+    :root{color-scheme:dark;--ink:#f2f0e8;--muted:#aaa99f;--paper:#151614;--white:#20211e;--line:#383932;--lime:#d7f36a;--coral:#ff8b77;--blue:#91a0ff;--shadow:0 22px 70px #00000045}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:Manrope,'Noto Sans TC',sans-serif;display:grid;place-items:center;padding:30px 18px;overflow-x:hidden}
     body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(1px);pointer-events:none}body:before{width:320px;height:320px;background:#e8e9da;left:-155px;top:12%}body:after{width:250px;height:250px;background:#e9e8f3;right:-110px;bottom:8%}
     button{font:inherit;color:inherit}.app{width:min(100%,470px)}
@@ -18,6 +18,15 @@
     .status{height:27px;display:flex;justify-content:center;align-items:center;gap:8px;font-size:12px;font-weight:700;margin-bottom:14px;color:#55564f}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px #d7f36a35}.status.won .status-dot{background:#b9dc46}.status.draw .status-dot{background:#d4c16a}.board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;aspect-ratio:1/1}.cell{position:relative;border:1px solid #edebe4;border-radius:18px;background:#f8f7f3;display:grid;place-items:center;cursor:pointer;transition:transform .17s,background .17s,border-color .17s,box-shadow .17s;user-select:none}.cell:empty:hover{transform:translateY(-2px);background:#f2f2e9;border-color:#e2e2d6;box-shadow:0 7px 16px #3434140c}.cell:disabled{cursor:default}.cell .symbol{font-size:clamp(52px,16vw,78px);font-weight:700;line-height:1;animation:pop .22s cubic-bezier(.2,.9,.3,1.4)}.symbol.x{color:var(--blue)}.symbol.o{color:var(--coral)}.cell.winner{background:#f3f6e6;border-color:#dce7ad}.cell.winner .symbol{color:#606f2c}@keyframes pop{from{transform:scale(.45);opacity:.3}to{transform:scale(1);opacity:1}}
     .bottom{display:flex;align-items:center;justify-content:space-between;margin-top:20px;gap:10px}.hint{font-size:11px;color:#a1a198}.reset{border:1px solid var(--line);background:var(--white);padding:10px 15px;border-radius:11px;font-size:11px;font-weight:700;cursor:pointer;transition:.18s}.reset:hover{border-color:#c9caac;background:#fcfcf3}.reset .arrow{font-size:14px;margin-right:5px;vertical-align:-1px}
     .footer{display:flex;justify-content:center;gap:6px;align-items:center;color:#a2a197;font-size:10px;margin-top:19px;letter-spacing:.04em}.footer b{color:#d5d4ca;font-weight:400}
+    body:before{background:#24261f}body:after{background:#24232e}
+    .brand-mark{background:var(--lime);color:#20211b}.edition{color:#797a71}
+    .card{border-color:#30312b}.eyebrow,.mode-label{color:#92938a}
+    .segmented{background:#191a17}.mode-btn{color:#a3a39a}.mode-btn[aria-pressed="true"]{background:#30312b;color:var(--ink);box-shadow:0 2px 9px #0005}
+    .scoreboard{border-color:var(--line)}.mark.x{color:#a4adff;background:#2d3043}.mark.o{color:#ff9c8a;background:#3d2c28}
+    .divider{color:#56574f}.status{color:#d0cfc6}.status-dot{box-shadow:0 0 0 4px #d7f36a24}
+    .cell{background:#292a26;border-color:#363730}.cell:empty:hover{background:#30312b;border-color:#4a4c3d;box-shadow:0 7px 16px #0004}
+    .cell.winner{background:#343a25;border-color:#58633b}.cell.winner .symbol{color:#d7f36a}
+    .hint,.footer{color:#92938a}.footer b{color:#52534c}.reset{background:#292a26;border-color:#41423a;color:#ebe9e0}.reset:hover{border-color:#70754e;background:#303126}
     @media(max-width:430px){.card{padding:23px 19px;border-radius:24px}.cell{border-radius:15px;gap:8px}.scoreboard{padding:12px}.divider{padding:0 9px}.player{gap:7px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
   </style>
